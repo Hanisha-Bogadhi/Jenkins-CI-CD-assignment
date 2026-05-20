@@ -6,7 +6,7 @@ CORS(app)
 
 @app.route('/')
 def home():
-    return {"message": "Backend is running"}
+    return {"message": "Backend is Updated to test"}
 
 @app.route('/submit', methods=['POST'])
 def submit():
