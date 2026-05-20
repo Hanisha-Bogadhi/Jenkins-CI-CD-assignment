@@ -6,8 +6,7 @@ CORS(app)
 
 @app.route('/')
 def home():
-    return {"message": "Backend is running"}
-
+    return {"message": "Testing automatic CI/CD pipeline & CI/CD Pipeline Working Successfully"}
 @app.route('/submit', methods=['POST'])
 def submit():
     data = request.get_json()

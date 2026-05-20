@@ -1,5 +1,4 @@
-# Python
-__pycache__/
+# Python__pycache__/
 *.pyc
 venv/
 
@@ -23,5 +22,14 @@ Thumbs.db
 # Python virtual environment
 backend/myenv/
 
-# Node lock file
-frontend/package-lock.jsons
+# Linux packages
+*.deb
+
+# Logs
+*.log
+
+# PM2
+.pm2/
+
+# Bash history
+.bash_history
